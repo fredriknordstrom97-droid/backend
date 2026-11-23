@@ -30,8 +30,4 @@ test('GET /api/hello answers with JSON', async () => {
     assert.equal(res.status, 200);
     assert.equal(res.headers.get("content-type"), "application/json");
     assert.deepEqual(await res.json(), { "message": "Hello World" });
-  // 1. Send a request to /api/hello with fetch()
-  // 2. Check that the status is 200
-  // 3. Check that the content-type header contains application/json
-  // 4. Check that the body is { message: 'Hello World' }
 })

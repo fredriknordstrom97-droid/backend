@@ -26,8 +26,8 @@ test('an unknown path gives 404', async () => {
 })
 
 test('GET /api/hello answers with JSON', async () => {
-    const res = await fetch(`${baseUrl}/api/hello`);
-    assert.equal(res.status, 200);
-    assert.equal(res.headers.get("content-type"), "application/json");
-    assert.deepEqual(await res.json(), { "message": "Hello World" });
+  const res = await fetch(`${baseUrl}/api/hello`)
+  assert.equal(res.status, 200)
+  assert.equal(res.headers.get('content-type'), 'application/json')
+  assert.deepEqual(await res.json(), { message: 'Hello World' })
 })

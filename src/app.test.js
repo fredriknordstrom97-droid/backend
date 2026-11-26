@@ -27,10 +27,10 @@ test('an unknown path gives 404', async () => {
 })
 
 test('GET /api/hello answers with JSON', async () => {
-    const res = await fetch(`${baseUrl}/api/hello`);
-    assert.equal(res.status, 200);
-    assert.match(res.headers.get("content-type"), /application\/json/);
-    assert.deepEqual(await res.json(), { "message": "Hello World" });
+  const res = await fetch(`${baseUrl}/api/hello`)
+  assert.equal(res.status, 200)
+  assert.match(res.headers.get('content-type'), /application\/json/)
+  assert.deepEqual(await res.json(), { message: 'Hello World' })
 })
 
 test('GET /api/hello/:name greets the name', async () => {
@@ -40,13 +40,13 @@ test('GET /api/hello/:name greets the name', async () => {
 })
 
 test('?lang=sv greets in Swedish', async () => {
-    const res = await fetch(`${baseUrl}/api/hello/Ada?lang=sv`);
-    assert.equal(res.status, 200);
-    assert.deepEqual(await res.json(), { message: "Hej Ada" });
+  const res = await fetch(`${baseUrl}/api/hello/Ada?lang=sv`)
+  assert.equal(res.status, 200)
+  assert.deepEqual(await res.json(), { message: 'Hej Ada' })
 })
 
 test('an unknown language gives 400', async () => {
-    const res = await fetch(`${baseUrl}/api/hello/Ada?lang=cc`);
-    assert.equal(res.status, 400);
-    assert.deepEqual(await res.json(), { error: "Unknown language: cc" });
+  const res = await fetch(`${baseUrl}/api/hello/Ada?lang=cc`)
+  assert.equal(res.status, 400)
+  assert.deepEqual(await res.json(), { error: 'Unknown language: cc' })
 })

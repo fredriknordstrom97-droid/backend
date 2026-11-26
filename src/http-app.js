@@ -10,8 +10,8 @@ export function createApp() {
 
     if (req.method === 'GET' && req.url === '/api/hello') {
       res.writeHead(200, { 'Content-Type': 'application/json' })
-      const obj = { "message": "Hello World" }
-      res.end(JSON.stringify(obj));
+      const obj = { message: 'Hello World' }
+      res.end(JSON.stringify(obj))
       return
     }
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' })

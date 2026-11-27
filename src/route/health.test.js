@@ -5,7 +5,6 @@ import app from '../app.js'
 let server
 let baseUrl
 
-// Start the app on a free port before the tests, stop it after.
 before(async () => {
   await new Promise((resolve) => {
     server = app.listen(0, resolve)

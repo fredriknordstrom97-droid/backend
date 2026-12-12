@@ -1,0 +1,9 @@
+product list
+product show 3
+product show 4.6
+product show 46
+product add "boreal synergy" "climbing shoe" 1100 10 2
+product add "boreal synergy" "climbing shoe" 10 2
+product add "boreal synergy" "climbing shoe" 1100 10 7
+supplier list
+product list 

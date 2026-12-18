@@ -61,8 +61,6 @@ export async function updateFilm(id, { title, year, rating, director_id }) {
 }
 
 export async function deleteFilm(id) {
-  const [result] = await pool.query(
-    'DELETE FROM film WHERE id = ?', [id]
-  )
+  const [result] = await pool.query('DELETE FROM film WHERE id = ?', [id])
   return result.affectedRows
 }

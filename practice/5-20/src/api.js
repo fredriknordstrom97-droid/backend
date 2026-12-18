@@ -1,5 +1,13 @@
 import express from 'express'
-import { getFilms, getFilm, getDirectors, searchFilms, addFilm, updateFilm, deleteFilm } from './film.js'
+import {
+  getFilms,
+  getFilm,
+  getDirectors,
+  searchFilms,
+  addFilm,
+  updateFilm,
+  deleteFilm,
+} from './film.js'
 
 const router = express.Router()
 
@@ -59,7 +67,7 @@ router.delete('/films/:id', async (req, res) => {
   if (delFilm === 0) {
     return res.status(404).json({ error: `Film ${id} not found` })
   }
-  res.json( {message: `Film ${id} deleted`})
+  res.json({ message: `Film ${id} deleted` })
 })
 
 export default router

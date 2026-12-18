@@ -23,6 +23,11 @@ export async function getFilm(id) {
   return rows[0]
 }
 
+export async function getDirector(id) {
+  const [rows] = await pool.query('SELECT * FROM director WHERE id = ?', [id])
+  return rows[0]
+}
+
 export async function getDirectors() {
   const [rows] = await pool.query('SELECT * FROM director ORDER BY name')
   return rows
